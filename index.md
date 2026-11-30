@@ -5,12 +5,14 @@ Transforming complex information into clear, actionable insights is crucial, esp
 
 The course empowers students to create interactive data visualizations that drive social change and help solve real-world issues. Throughout the course, we will focus on how visualizations apply in social contexts. We will learn to analyze and interpret data on social issues such as public health, climate change, inequality, and education. By developing interactive visualizations, students will be equipped to present data in ways that engage diverse audiences, inform policy decisions, and foster community action.
 
+## [Presentation Voting Link](https://forms.gle/s6VRpbCfAALBJsVV7)
+
 ## Final Projects from CSE 4507, Fall 2026
+Project presentation order:
 - [Visualizing Forks](https://csex57.github.io/visualizing-forks/)
 - [Rat Pack](https://csex57.github.io/rat-pack/)
 - [Pop Music](https://csex57.github.io/pop-music)
 - [AI Infrastructure Impact](https://csex57.github.io/ai-infrastructure-impact/)
-- [Pop Music](https://csex57.github.io/pop-music)
 - [Fly-Sense](https://csex57.github.io/fly-sense)
 - [Unhinged Analysis](https://csex57.github.io/unhinged-analysis)
 - [Disney World](https://csex57.github.io/disneyworld)
